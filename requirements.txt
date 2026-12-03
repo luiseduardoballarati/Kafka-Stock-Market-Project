@@ -1,0 +1,4 @@
+kafka-python
+pandas
+boto3
+jupyter
